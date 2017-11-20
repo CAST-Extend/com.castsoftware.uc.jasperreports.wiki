@@ -11,7 +11,7 @@ This extension will analyze .jrxml source files.
 
 # JasperReports versions compatibility
 
-This extension is compatible with following versions of XSLT:
+This extension is compatible with following versions of JasperReports:
 
 | JasperReports version   | Supported | Comment |
 | ------------------------|:---------:|:--------|
