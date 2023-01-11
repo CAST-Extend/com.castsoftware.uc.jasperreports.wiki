@@ -95,7 +95,7 @@ Custom objects will be created in Analysis Service as follow:
 
 ## Sample graphical view in Enlighten
 
-[Enligthen screenshot](https://github.com/CAST-Extend/com.castsoftware.uc.jasperreports/blob/master/Enlighten%20screenshot.PNG)
+![Enlighten screen-shot](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jasperreports/master/Enlighten%20screenshot.PNG)
 
 
 <a name="links"></a>
